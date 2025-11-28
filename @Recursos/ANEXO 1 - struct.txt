@@ -1,0 +1,8 @@
+   public struct ficha
+    { //declarar cada membro com o "âmbito" public + respetivo tipo:
+        public int numero;
+        public string nome;
+        public string freguesia;
+        public int ano;
+        public char sexo;
+    }

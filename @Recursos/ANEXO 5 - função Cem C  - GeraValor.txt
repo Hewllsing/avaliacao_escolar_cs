@@ -1,0 +1,13 @@
+
+        private int GeraValor()
+        {   //devolve valor entre 6 e 20
+            int avaliacao;
+            Random r = new Random();
+
+            avaliacao = r.Next(6, 21);
+            //reduzir, mas não impossibilitar, a ocorrência de negativas e de valores acima de 18:
+            if (avaliacao < 10 || avaliacao > 18) { avaliacao = r.Next(6, 21); }
+            return avaliacao;
+        }
+
+ 

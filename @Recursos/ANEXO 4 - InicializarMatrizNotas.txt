@@ -1,0 +1,18 @@
+   
+        public void InitMatriz(ref int[,] m)
+        {
+            int fator = 10000000;//modificar este valor se a geração ficar lenta
+
+            for (int i = 0; i < 20; i++)
+            {
+                for (int j = 0; j < 10; j++)
+                {
+                    for (int k = 0; k < fator; k++)
+                    {
+                        //diversão ao processador, 
+                        //para melhorar a geração de aleatórios
+                    }
+                    m[i, j] = GeraValor();
+                }
+            }
+        }
